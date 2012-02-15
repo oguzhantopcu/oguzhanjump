@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Processing build/export çıktıları
+application.windows32/
+application.windows64/
+application.macosx/
+application.linux32/
+application.linux64/
+application.linux-arm64/
+application.linux-armv6hf/
+out/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Java
+*.class
+hs_err_pid*
+
+# Geçici
+*.log
+*.tmp
+*~
